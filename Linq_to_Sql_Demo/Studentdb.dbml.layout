@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="Studentdb">
+  <DataContextMoniker Name="/StudentdbDataContext" />
+  <nestedChildShapes>
+    <classShape Id="b522bec4-1b89-4ec6-a781-07d21dbe3452" absoluteBounds="0.5, 0.75, 2.875, 1.7708968098958331">
+      <DataClassMoniker Name="/StudentdbDataContext/Student" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3b156578-2929-4937-9bb6-4b8bd929c57e" absoluteBounds="0.515, 1.21, 2.8449999999999998, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
